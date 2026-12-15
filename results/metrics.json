@@ -1,0 +1,20 @@
+{
+  "samples": 178,
+  "features": 13,
+  "clusters": 3,
+  "silhouette": 0.2848589191898987,
+  "davies_bouldin": 1.3891879777181648,
+  "calinski_harabasz": 70.94000800315118,
+  "inertia": 1277.928488844643,
+  "pca_explained_variance": [
+    0.36198848099926323,
+    0.19207490257008988
+  ],
+  "cluster_counts": [
+    65,
+    51,
+    62
+  ],
+  "missing_values": 0,
+  "duplicate_rows": 0
+}

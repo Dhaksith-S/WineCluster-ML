@@ -1,0 +1,151 @@
+/* Warm ink, burgundy surfaces, and a print-inspired display face. */
+[data-testid="stAppViewContainer"] {
+  background: #181119;
+}
+[data-testid="stHeader"] {
+  background: #181119;
+}
+[data-testid="stAppDeployButton"] {
+  display: none;
+}
+[data-testid="stMainBlockContainer"] {
+  max-width: 92rem;
+  padding-top: 3.1rem;
+  padding-bottom: 3rem;
+}
+[data-testid="stSidebar"] {
+  background: #211720;
+  border-right: 1px solid #49313f;
+}
+[data-testid="stSidebarContent"] {
+  padding-top: 0.6rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.72rem;
+  margin-bottom: 0.45rem;
+}
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 0.55rem;
+  background: #963754;
+  color: #fff4f4;
+  font: bold 1.36rem Georgia, serif;
+}
+.brand-name {
+  font: bold 1.38rem Georgia, serif;
+  color: #fff0f4;
+}
+[data-testid="stSidebar"] [role="radiogroup"] {
+  gap: 0.25rem;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label {
+  width: 100%;
+  border-radius: 0.4rem;
+  min-height: 2.42rem;
+  padding: 0.34rem 0.52rem;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+  background: #422637;
+  box-shadow: inset 3px 0 #ee91a7;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+  background: #392431;
+}
+[data-testid="stHeading"] h1, [data-testid="stHeading"] h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: -0.038em;
+  color: #fff3f4;
+}
+[data-testid="stHeading"] h1 {
+  font-weight: 500;
+  font-size: clamp(2.5rem, 4.3vw, 4.2rem);
+  line-height: 1.05;
+}
+[data-testid="stHeading"] h2 {
+  font-weight: 500;
+}
+[data-testid="stMarkdownContainer"] p {
+  max-width: 76ch;
+}
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {
+  opacity: 1;
+  color: #d0b9c6;
+}
+[data-testid="stMetric"] {
+  padding: 0.95rem 1rem;
+  border: 1px solid #4b3241;
+  background: #251923;
+  border-radius: 0.55rem;
+}
+[data-testid="stMetricValue"] {
+  font: 2.05rem Georgia, serif;
+  font-variant-numeric: tabular-nums;
+  color: #fff2f3;
+}
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stForm"] {
+  border-color: #513645;
+}
+.st-key-overview_chart {
+  background: #231822;
+  border-radius: 0.7rem;
+}
+.hero-intro {
+  padding-top: 0.25rem;
+  color: #dcc6d1;
+  line-height: 1.65;
+  max-width: 39ch;
+}
+.workflow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none !important;
+}
+.workflow li {
+  padding: 0.63rem 0.17rem 0.3rem;
+  border-top: 1px solid #714255;
+}
+.workflow strong, .workflow span {
+  display: block;
+}
+.workflow span {
+  color: #d2bac7;
+  font-size: 0.87rem;
+  margin-top: 0.25rem;
+}
+.cluster-dot {
+  display: inline-block;
+  width: 0.72rem;
+  height: 0.72rem;
+  margin-right: 0.45rem;
+  border-radius: 50%;
+}
+[data-testid="stFormSubmitButton"] button {
+  background: #a33d5a;
+  border-color: #d87592;
+  color: #fff8fa;
+  font-weight: 650;
+}
+:is(button, input, select, a):focus-visible {
+  outline: 2px solid #f6a9bd;
+  outline-offset: 3px;
+}
+@media (max-width: 640px) {
+  [data-testid="stMainBlockContainer"] {
+    padding: 2.65rem 1rem 2rem;
+  }
+  [data-testid="stMetricValue"] {
+    font-size: 1.7rem;
+  }
+  .js-plotly-plot .modebar-container {
+    transform: translateY(-23px);
+  }
+}
